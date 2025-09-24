@@ -1,0 +1,9 @@
+#include <stdio.h> // 헤더파일
+
+int main() # main함수 // int 반환
+{
+    int A, B; 
+    scanf("%d %d", &A, &B);
+    printf("%d\n", A + B); 
+    return 0; 
+}
